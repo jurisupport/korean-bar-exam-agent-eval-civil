@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "korean-law": {
+      "type": "stdio",
+      "command": "/opt/homebrew/bin/korean-law-mcp",
+      "args": [],
+      "env": {
+        "LAW_OC": "jurisupport"
+      }
+    }
+  }
+}
